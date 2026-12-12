@@ -1,7 +1,7 @@
 ![banner](assets/banner.jpg)
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+agent+infrastructure+in+TypeScript;Forge+-+terminal+coding+agent+harness;Cell+-+sandboxed+code+execution;CS+student+-+developer+tools+enthusiast" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+agent+infrastructure+in+TypeScript;Forge+-+terminal+coding+agent+harness;Cell+-+sandboxed+code+execution;Vigil+-+LLM+observability+%26+evaluation;CS+student+-+developer+tools+enthusiast" alt="typing" />
 </div>
 
 <div align="center">
@@ -24,6 +24,9 @@ $ ./forge --print "refactor the retry logic in src/core"
 
 $ ./cell run ./main.py --lang python
 > hello from the sandbox
+
+$ vigil serve
+> see every LLM call — prove every improvement
 ```
 
 ---
@@ -41,10 +44,14 @@ $ ./cell run ./main.py --lang python
 <div align="center">
   <a href="https://github.com/RzcharDx/forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=RzcharDx&repo=forge&theme=dark" alt="Forge" /></a>
   <a href="https://github.com/RzcharDx/cell"><img src="https://github-readme-stats.vercel.app/api/pin/?username=RzcharDx&repo=cell&theme=dark" alt="Cell" /></a>
+  <a href="https://github.com/RzcharDx/vigil"><img src="https://github-readme-stats.vercel.app/api/pin/?username=RzcharDx&repo=vigil&theme=dark" alt="Vigil" /></a>
 </div>
+
+Build the agent, run the agent, watch the agent — one trilogy, 21,000+ lines, 420+ tests.
 
 - **[Forge](https://github.com/RzcharDx/forge)** — a terminal coding agent harness: agent loop, 9 built-in tools, permission engine, TUI, MCP, skills. TypeScript, zero runtime dependencies, 146 tests.
 - **[Cell](https://github.com/RzcharDx/cell)** — a sandboxed code execution service in the style of E2B: run code in isolation over HTTP or CLI, with bwrap/process runtimes, warm pool, timeouts, streaming logs. TypeScript, 132 tests.
+- **[Vigil](https://github.com/RzcharDx/vigil)** — an LLM observability & evaluation platform: trace ingestion, cost/latency analytics, prompt versioning, offline evals with regression detection, TypeScript SDK and web dashboard. Zero runtime dependencies, 144 tests.
 
 ### 🛠️ TECH STACK
 
